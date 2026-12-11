@@ -55,6 +55,9 @@ This project is an interactive Power BI dashboard developed to analyze chocolate
 * Dashboard Development
 * Business Intelligence Reporting
 
-## 👨‍💻 Author
+## Author
 
-Karan Kumar Chauhan | B.Tech (Computer Science and Engineering - Data Science)
+**Karan Kumar Chauhan**
+
+- GitHub: [@coderrzkaran18](https://github.com/coderrzkaran18)
+- LinkedIn: [Karan Chauhan](https://linkedin.com/in/krn18)
